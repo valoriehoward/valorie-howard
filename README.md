@@ -28,8 +28,8 @@ Career Goals & Focus
 Coming Soon
 
 * **SQL Project:** 
-* **Capstone Project:** [Add Link]
-* **Excel Project:** [Add Email]
+* **Capstone Project:** 
+* **Excel Project:** 
 
 Let's Connect
 
