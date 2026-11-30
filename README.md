@@ -30,3 +30,8 @@ Coming Soon
 * **SQL Project:** 
 * **Capstone Project:** [Add Link]
 * **Excel Project:** [Add Email]
+
+Let's Connect
+
+* **LinkedIn:** www.linkedin.com/in/valoriehoward
+* **Email:** valorielhoward@gmail.com
