@@ -1,7 +1,7 @@
 # valorie-howard
 # Hi, I'm Valorie Howard 
 
-I am a versatile **Licensed Insurance Agent, Business Owner, and Customer Operations Specialist** with a strong background in client relations, regulatory compliance, and analytical problem-solving. Having managed my own business ventures alongside roles in insurance, customer service, and independent 1099 contracting, I combine entrepreneurial adaptability with precision-driven workflow management.
+I am a versatile ****Licensed Insurance Agent, Business Owner, and Customer Operations Specialist**** with a strong background in client relations, regulatory compliance, and analytical problem-solving. Having managed my own business ventures alongside roles in insurance, customer service, and independent 1099 contracting, I combine entrepreneurial adaptability with precision-driven workflow management.
 
 I am currently expanding my technical footprint—applying my operational and data-tracking expertise to **healthcare revenue cycle management, data analysis, and process automation**—and using this GitHub space to showcase structured workflows, tracking dashboards, and documentation projects.
 
